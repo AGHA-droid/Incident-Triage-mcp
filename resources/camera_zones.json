@@ -1,0 +1,6 @@
+{
+  "zones": [
+    {"zone_id": "zone-gate-n", "camera_id": "cam-gate-north-01", "sensitivity": "high"},
+    {"zone_id": "zone-mdf", "camera_id": "cam-mdf-02", "sensitivity": "critical"}
+  ]
+}
